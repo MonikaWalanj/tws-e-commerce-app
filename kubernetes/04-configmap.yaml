@@ -6,7 +6,7 @@ metadata:
 data:
   MONGODB_URI: "mongodb://mongodb-service:27017/easyshop"
   NODE_ENV: "production"
-  NEXT_PUBLIC_API_URL: "https://easyshop.letsdeployit.com/api"
-  NEXTAUTH_URL: "https://easyshop.letsdeployit.com/"
-  NEXTAUTH_SECRET: "HmaFjYZ2jbUK7Ef+wZrBiJei4ZNGBAJ5IdiOGAyQegw="
-  JWT_SECRET: "e5e425764a34a2117ec2028bd53d6f1388e7b90aeae9fa7735f2469ea3a6cc8c"
+  NEXT_PUBLIC_API_URL: "https://a0bac93d8ab574e7587df1de520c531d-745517049.eu-west-1.elb.amazonaws.com/api"
+  NEXTAUTH_URL: "https://a0bac93d8ab574e7587df1de520c531d-745517049.eu-west-1.elb.amazonaws.com/"
+  NEXTAUTH_SECRET: "tNOy3qJ+bbm18UrHzsRsi+jXzese6jIp/N0yQqtSs98="
+  JWT_SECRET: "7495715049316d275ceb7628f04050f1d87a6c5e1bab46e915c4fd009bc1d56b"
