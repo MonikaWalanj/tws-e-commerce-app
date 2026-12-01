@@ -10,10 +10,10 @@ metadata:
 spec:
   tls:
   - hosts:
-    - easyshop.letsdeployit.com
+    - a0bac93d8ab574e7587df1de520c531d-745517049.eu-west-1.elb.amazonaws.com
     secretName: easyshop-tls-secret  # Cert-Manager will manage this
   rules:
-  - host: easyshop.letsdeployit.com
+  - host: a0bac93d8ab574e7587df1de520c531d-745517049.eu-west-1.elb.amazonaws.com
     http:
       paths:
       - path: /
